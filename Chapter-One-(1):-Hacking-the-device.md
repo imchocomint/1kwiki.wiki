@@ -1,0 +1,1 @@
+This chapter will cover how to hack and CFW the Vita, mainly focusing on the 1000 model.
