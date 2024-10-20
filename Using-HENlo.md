@@ -19,7 +19,7 @@ HENkaku allows you to run unsigned apps, and VitaDeploy helps you to install hom
 
 ## Creating an internal memory card
 
-The Vita 1000 model does not have any kind of internal memory card like the 2000, but it shares the same internal memory chip. The device has [4GB](https://www.psdevwiki.com/vita/Storage) of internal memory, which could be used to create an internal memory card (similar to the 2000, but it came by default).
+The Vita 1000 model does not have any kind of internal memory card like the 2000, but it shares the same internal memory chip. The device has [nearly 4GB](https://www.psdevwiki.com/vita/Storage) of internal memory, which could be used to create an internal memory card (similar to the 2000, but it came by default).
 
 From the henlo-bootstrap screen above, use the down key to navigate to the second row "Install henkaku", then press the `x` button. Wait for some seconds, depends on the internet connection. Then navigate to the 3rd and 4th row and do the same.
 
@@ -28,5 +28,13 @@ The device will reboot. Trigger the exxploit again. This time use the 2nd and 3r
 Go to "Settings" app, then choose "HENkaku Settings". Click on "Enable Unsafe Homebrew", the close the app.
 
 Relaunch VitaDeploy. Choose "Miscellaneous", then "Create an internal memory card". Agree and wait for some seconds. Navigate to "Default 2xxx storage configuration" and press `x`. Wait for the device to reboot.
+
+Remove all memory cards if you haven't. Open "Settings", then "Format" - "Restore this system". Agree to all the things it says. The device will reboot.
+
+## Re-triggering the exploit
+
+Complete the initial setup **(do not link PSN account)**. Re-trigger the exploit using above steps, but you only need to use the 2nd and 3rd row. Then choose "Exit". Go to "HENkaku Settings" and enable unsafe homebrews like you've done above.
+
+Congratulation, you've succeeded in hacking your Vita 1000. But remember, this is just temporary, until...
 
 
