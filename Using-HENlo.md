@@ -2,7 +2,7 @@ HENlo is an exploit chain which allows homebrews and pirated games to run. It wo
 
 This exploit is [semi-untethered (like in iOS jailbreaking)](https://en.wikipedia.org/wiki/IOS_jailbreaking#Semi-untethered), which means that you need to trigger the exploit every time you reboot the device.
 
-Before attempting to do this, please read [this](https://vita.hacks.guide/using-henlo.html#required-reading) carefully since I won't elaborate this part. Also, you must read [this](https://github.com/imchocomint/1kwiki/wiki/Checking-compatibility) and [this](https://github.com/imchocomint/1kwiki/wiki/Before-hacking) if you haven't.
+Before attempting to do this, please read [this](https://vita.hacks.guide/using-henlo.html#required-reading) carefully since I won't elaborate this part. Also, you must read [this](https://github.com/imchocomint/1kwiki/wiki/Chapter-One-(1):-Hacking-the-device) if you haven't.
 
 # Launching HENlo
 
