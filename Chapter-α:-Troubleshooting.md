@@ -8,4 +8,17 @@ This happens because of various reasons, as pointed on [this post](https://www.r
 You can replace the SD2Vita adapter. If you're unsure, replace the SD card as well.
 
 ## Limiting PS Vita power input
+This remove the NoPowerLimits and PSVshell plugins, which overclock the device.
 
+On VitaShell, go to ur0:tai. Find the file `config.txt` and open it. Find and remove these two lines:
+
+`#ur0:tai/NoPowerLimits.skprx`
+
+`#ur0:tai/psvshell.skprx`
+
+Save and reboot the device. That should do the job. You may remove the plugins' file if you want.
+
+## Replacing the motherboard
+You can find replacement parts on AliExpress for less than $40. But with that you may be able to get a new 2000 model.
+
+# Payload not working
