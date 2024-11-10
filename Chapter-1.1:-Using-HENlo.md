@@ -11,7 +11,7 @@ Assumes that you have already set up the internet connection on your Vita, launc
 If successful, your screen would look like this: 
 ![Image](https://user-images.githubusercontent.com/30833773/211209121-d036c67b-9ed3-444c-b4d2-5932ad5466e5.jpg "screen")
 
-If not, see Troubleshooting at the end of this section.
+If not, see [Troubleshooting](https://github.com/imchocomint/1kwiki/wiki/Chapter-%CE%B1:-Troubleshooting).
 
 # Installing HENkaku and VitaDeploy
 
@@ -25,7 +25,7 @@ From the henlo-bootstrap screen above, use the down key to navigate to the secon
 
 The device will reboot. Trigger the exxploit again. This time use the 2nd and 3rd row only. After success, navigate to "Exit". Launch VitaDeploy from the icon (not the "near" icon) to check first.
 
-Go to "Settings" app, then choose "HENkaku Settings". Click on "Enable Unsafe Homebrew", the close the app.
+Go to "Settings" app, then choose "HENkaku Settings". Click on "Enable Unsafe Homebrew", then close the app.
 
 Relaunch VitaDeploy. Choose "Miscellaneous", then "Create an internal memory card". Agree and wait for some seconds. Navigate to "Default 2xxx storage configuration" and press `x`. Wait for the device to reboot.
 
