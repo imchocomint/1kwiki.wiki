@@ -22,7 +22,7 @@ If your original firmware is not the lastest version, update it. It will remove 
 
 Most sellers will give you a SD2Vita. There are some giving both SD2Vita and the Vita card as well, like mine. 
 
-If you attempt to use a Vita card only, try to aim for 32GB. But if you decide to use SD cards, aim for something like 64 or 128GB. I have a 32GB card, and the experience is so painful.
+If you attempt to use a Vita card only, try to aim for 32GB. But if you decide to use SD cards, aim for something like 64 or 128GB. You should get one from reputable brands like SanDisk, Kingston, WD or Kioxia (formerly Toshiba). Cheap Chinese cards usually have problems with the device.
 
 
-Ok, now you've already got your device with no error, let's go to the next part: **Hacking and CFWing the device**.
+Ok, now you've already got your device with no error, let's go to the next part: **[Hacking the device](https://github.com/imchocomint/1kwiki/wiki/Chapter-1.0:-Hacking-the-device)**.
