@@ -12,7 +12,7 @@ There's also melting joystick cap. Most of you won't/don't have these, but I do.
 
 Other issues will be mentioned in Troubleshooting. 
 
-# **Software-wide problems**
+# **Software issues**
 
 Most of the second-hand devices that I found have been hacked and CFWed. But if not you can (and should) hack it. Hacking the PS Vita 2000 is straightfoward, but the 1000 needs some tinkering.
 
