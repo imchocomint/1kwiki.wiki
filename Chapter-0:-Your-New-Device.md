@@ -4,7 +4,7 @@ Most devices come from secondhand sources, but I have seen some boxed devices go
 
 # **Hardware issues**
 
-Most of the time you'll get a good enough Vita for a decent price, but for those of you who've been blindly buying, check for **screen issues first**. The PS Vita 1000 screen can easily get burned, and you can only replace it (with the front panel altogether). There is already a [permanent fix](https://www.facebook.com/groups/playstationcantho/posts/2922107734610052/) (sorry for posting Facebook link) by replacing the OLED TFT backplane to the one of similar size. It's not so hard to perform, but it won't worth it if you do it yourself.
+Most of the time you'll get a good enough Vita for a decent price, but for those of you who've been blindly buying, check for **screen issues first**. The PS Vita 1000 screen can easily get burned, and you can only replace it (with the front panel altogether). There is already a permanent fix by replacing the OLED polarizing film to the one of similar size. It's not so hard to perform, but it won't worth it if you do it yourself.
 
 You may find some sellers saying that the device has a GPU crash. It's usually on hacked 1000 devices, but there must be some cases on the 2000. Basically the GPU is overflowed with power (electricity), and need replacing. Of course, that's expensive but there's a temporary fix that I'll put in the Troubleshooting section.
 
