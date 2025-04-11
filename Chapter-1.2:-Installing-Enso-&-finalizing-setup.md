@@ -1,6 +1,6 @@
 Enso (styled `Ensō`) is a boot-time exploit enabler. It is a complete CFW solution for the Vita, regardless of model.
 
-Enso can be manually installed by a `.vpk` file, but in here we're using VitaDeploy.
+Enso can be manually installed using a `.vpk` file, but in here we're using VitaDeploy.
 
 Again, issues is on [Troubleshooting](https://github.com/imchocomint/1kwiki/wiki/Chapter-%CE%B1:-Troubleshooting) page.
 # Installing Enso
@@ -28,7 +28,7 @@ We're installing VitaShell, a file manager; YAMT, a storage manager and driver (
 Go to VitaDeploy, then pick these apps and install them like you've done with iTLS installer. Wait for them to finish, then exit the app. 
 
 ## Spoofing version (for PS Network)
-Jailbreaking the device does not remove your ability to play legal game, but some games (like Stardew Valley) does require the lastest version of firmware to run. In addition, playing on multiplayer does require firmware version to be lastest.
+Jailbreaking the device does not remove your ability to play legal game, but some games (like Stardew Valley) require the lastest version of the firmware to run. In addition, playing multiplayer does require firmware version to be the lastest version.
 
 Launch "Settings", then "HENkaku Settings". Check "Enable PSN spoofing" and "Enable Version Spoofing". Navigate to "Spoofed Version" and put the lastest firmware version available in, which should be 3.74 for now. Exit the app.
 # Footnotes
