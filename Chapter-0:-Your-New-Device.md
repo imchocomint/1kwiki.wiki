@@ -1,6 +1,6 @@
 If you are reading all of this, you definitely own a PS Vita (either 1000 or 2000). Probably there're someone reading who has neither of the mentioned ones, but anyway, just assume you have one.
 
-Most devices come from secondhand sources, but I have seen some boxed devices going for crazy prices. Whether you buy it new or used, you have to check your devices for these right after you recieved it.
+Most devices come from secondhand sources, but I have seen some boxed devices going for crazy prices. Whether you buy it new or used, you have to check your devices for these things right after you recieve it.
 
 # **Hardware issues**
 
