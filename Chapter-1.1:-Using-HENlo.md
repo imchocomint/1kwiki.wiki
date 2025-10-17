@@ -18,6 +18,7 @@ If not, see [Troubleshooting](https://github.com/imchocomint/1kwiki/wiki/Chapter
 HENkaku allows you to run unsigned apps, and VitaDeploy helps you to install homebrews, as well as CFW.
 
 ## Creating an internal memory card
+* This section was made before vita.hacks.guide update their guide.
 
 The Vita 1000 model does not have any kind of internal memory card like the 2000, but it shares the same internal memory chip. The device has [nearly 4GB](https://www.psdevwiki.com/vita/Storage) of internal memory, which could be used to create an internal memory card (similar to the 2000, but it came on default).
 
